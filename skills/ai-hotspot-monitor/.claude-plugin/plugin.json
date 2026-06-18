@@ -1,0 +1,7 @@
+{
+  "name": "ai-hotspot-monitor",
+  "description": "AI 热点监控技能 - 自动发现和追踪 AI 领域最新动态，支持多数据源扫描、关键词管理、热点获取",
+  "author": {
+    "name": "AI Hotspot Monitor"
+  }
+}
